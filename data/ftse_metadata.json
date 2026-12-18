@@ -1,1 +1,1 @@
-{"metadata": {"axes": {"y": "Open", "x": "Date"}, "visualize": {"fillColor": "#ED1C24", "custom-range-y": [10600, 11100], "custom-ticks-y": "10600, 10700, 10800, 10900, 11000, 11100", "lines": {"Open": {"color": "#ED1C24"}}}}}
+{"metadata": {"axes": {"y": "Open", "x": "Date"}, "visualize": {"fillColor": "#ED1C24", "custom-range-y": [10400, 10900], "custom-ticks-y": "10400, 10500, 10600, 10700, 10800, 10900", "lines": {"Open": {"color": "#ED1C24"}}}}}
